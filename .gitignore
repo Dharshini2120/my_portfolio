@@ -1,0 +1,14 @@
+# Ignore the virtual environment
+venv/
+
+# Ignore the local database (keep your project details local for now)
+db.sqlite3
+
+# Ignore compiled python files
+**/__pycache__/
+*.pyc
+
+# Ignore environment variables and OS files
+.env
+.DS_Store
+Thumbs.db
